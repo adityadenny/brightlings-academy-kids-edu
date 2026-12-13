@@ -3,7 +3,7 @@
  * via scripts/update-daily-content.js — do not edit by hand.
  */
 window.BRIGHTLINGS_DAILY = {
-  "date": "2026-12-12",
-  "quoteIndex": 16,
-  "featuredTestimonial": 1
+  "date": "2026-12-13",
+  "quoteIndex": 17,
+  "featuredTestimonial": 2
 };
