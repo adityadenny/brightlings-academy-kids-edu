@@ -1,6 +1,6 @@
 # Link & Asset Health Check
 
-Last checked: **2026-12-15** (UTC)
+Last checked: **2026-12-16** (UTC)
 
 Status: ✅ All clear — no broken anchors or missing local assets found.
 
